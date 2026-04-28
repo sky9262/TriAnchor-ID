@@ -1,0 +1,14 @@
+torch
+transformers
+accelerate
+diffusers
+safetensors
+insightface
+onnxruntime-gpu
+opencv-python
+numpy
+pillow
+matplotlib
+scipy
+scikit-learn
+tqdm

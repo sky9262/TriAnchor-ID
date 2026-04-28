@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large/generated model outputs
+outputs/
+checkpoints/
+models/
+*.ckpt
+*.safetensors
+*.onnx
+*.pt
+*.pth
+
+# Sensitive identity artifacts
+*.npy
+*.npz
+*.idcap
+reference_images/
+private_images/
+
+# System files
+.DS_Store

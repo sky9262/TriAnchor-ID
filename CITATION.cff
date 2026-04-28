@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the Zenodo preprint."
+title: "TriAnchor-ID: Multi-View Semantic Identity Anchoring for Pose-Aware Personalized Diffusion"
+authors:
+  - family-names: "Kumar"
+    given-names: "Akash"
+year: 2026
+doi: "10.5281/zenodo.19836585"
+url: "https://doi.org/10.5281/zenodo.19836585"
+license: "MIT"
